@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tactiquero Panel — Terms of Service</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F6F7FA,#151922);--surface:light-dark(#fff,#1C2230);--fg:light-dark(#1B1F2A,#E8EBF2);--muted:light-dark(#5A6275,#A2AABB);--line:light-dark(#DDE1EA,#2C3445)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 "Segoe UI",system-ui,-apple-system,sans-serif}
+.wrap{max-width:44rem;margin:0 auto;padding:2.5rem 16px 4rem}
+a{color:inherit}
+section{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:1.5rem;margin-top:1.5rem}
+h1{font-size:1.6rem;margin:0}
+.date{color:var(--muted);font-size:.85rem;margin:0 0 1rem}
+h3{font-size:1rem;margin:1.25rem 0 .25rem}
+.es{color:var(--muted);font-size:.92rem;border-top:1px dashed var(--line);margin-top:1.25rem;padding-top:.75rem}
+code{font-size:.88em;background:var(--bg);padding:0 .3em;border-radius:4px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p><a href="index.html">← Tactiquero Panel</a></p>
+  <section>
+    <h1>Terms of Service</h1>
+    <p class="date">Last updated: 7 December 2026</p>
+    <h3>1. Who can use it</h3>
+    <p>Tactiquero Panel is for the sole use of the owner of the Tactiquero channel. No account can be created and no service is provided to third parties.</p>
+    <h3>2. What it does</h3>
+    <p>With the owner's authorization, it reads the owner's own profile statistics and the list of the owner's public videos with their view counts. On TikTok it requests <code>user.info.basic</code>, <code>user.info.stats</code> and <code>video.list</code> to read the account's statistics, and <code>video.upload</code> to send the owner's own approved videos as drafts to the owner's TikTok inbox, where the owner reviews and posts them in the TikTok app. On YouTube it requests <code>youtube.readonly</code> and <code>yt-analytics.readonly</code> to read the channel's statistics, and <code>youtube.upload</code> to upload the owner's own approved videos to the owner's own channel.</p>
+    <h3>3. Platform rules</h3>
+    <p>Use of the app is subject to the terms of each platform it connects to, including the TikTok Developer Terms of Service, the YouTube API Services Terms of Service and the Google API Services User Data Policy. Access can be revoked at any time from each platform's app settings.</p>
+    <h3>4. No warranty</h3>
+    <p>The app is provided as is, for personal use, without warranty of any kind.</p>
+    <p class="es">Uso exclusivo del titular del canal. Lee estadísticas y sube solo los vídeos que el titular aprueba, a sus propias cuentas (en TikTok, como borrador). Sujeto a las condiciones de cada plataforma. Se ofrece tal cual, sin garantías.</p>
+  </section>
+</div>
+</body>
+</html>
